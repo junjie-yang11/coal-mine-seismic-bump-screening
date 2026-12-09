@@ -4,7 +4,13 @@
 
 Can monitoring records from one mining shift rank the risk of a high-energy seismic bump in the next shift? This study compares logistic regression (LR), random forest (RF), RBF-SVM and XGBoost on the same test folds, then examines how their performance changes when the input information changes.
 
-[Study design](#study-design) · [Model comparison](#model-comparison) · [Feature ablation](#feature-ablation) · [Reproducibility](#reproducibility) · [中文简介](#中文简介)
+[Manuscript](#manuscript) · [Study design](#study-design) · [Model comparison](#model-comparison) · [Feature ablation](#feature-ablation) · [Reproducibility](#reproducibility) · [中文简介](#中文简介)
+
+## Manuscript
+
+Final Chinese manuscript · [PDF](论文/煤矿下一班次高能矿震分类预测与模型比较_最终交稿版.pdf) · [Word](论文/煤矿下一班次高能矿震分类预测与模型比较_最终交稿版.docx)
+
+Earlier screening-focused report · [PDF](论文/煤矿下一班次高能矿震分类预测研究_文献与格式修订版.pdf) · [Word](论文/煤矿下一班次高能矿震分类预测研究_文献与格式修订版.docx) · [Historical repository snapshot](https://github.com/junjie-yang11/coal-mine-seismic-bump-screening/tree/8a5ec3f1dac56fa5a2023345d14e4993cb50ae24)
 
 ## Study design
 
@@ -60,9 +66,7 @@ Each outer fold uses the threshold that maximised F₂ on training out-of-fold s
 | Baseline data, validation and fitted models | [Original experiment](实验/), including the original fold assignments, 25 fitted models and validation records |
 | Locked ablation, saved predictions and replay | [Feature ablation guide](补充分析/特征消融/README.md) |
 | Table 4 and manuscript figures | [Figure numbering and rebuild guide](图件/模型比较版/README.md) |
-| Original Chinese research report | [Historical Word and PDF](论文/) |
-
-The existing Word and PDF document the earlier screening-focused version. They are retained as historical reports while the model-comparison manuscript completes its final checks. The [repository snapshot before the upgrade](https://github.com/junjie-yang11/coal-mine-seismic-bump-screening/tree/8a5ec3f1dac56fa5a2023345d14e4993cb50ae24) preserves the prior README and report context.
+| Manuscript and previous report | [Word and PDF](#manuscript) |
 
 For the ablation archive, the replay uses saved scores and the original fold assignments to check metrics, input groups and selection records. Model fitting can be run separately in the locked environment. Instructions and input paths are in the ablation guide.
 
