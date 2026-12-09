@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "completed_at_asia_shanghai": "2026-12-06T23:51:37+08:00",
+  "verification_command_elapsed_seconds": 2.062,
+  "frozen_plan_sha256": "bf1d2be29effd3e1bbce7a05bc96c3c46609358956458111016c69d344d7b72c",
+  "training_runner_sha256": "ff97b748bf3e7f2e380f210e19389a889fe814077fc00e3f5ba1b4b78dd21c61",
+  "verification_runner_sha256": "4d99bb48741ac26c28ce7f9b047c010eac46642dfd6d1c8dd6ff80f0526ff127",
+  "verification_mode": "saved CSV replay",
+  "original_archive": {
+    "provenance_hashes": "passed",
+    "matched_outer_and_inner_splits": "passed",
+    "source_rows_and_original_input_groups": "passed",
+    "saved_score_ap_and_roc_auc": "25 of 25 matched",
+    "logged_model_selection": "passed",
+    "baseline_rows_in_comparison": 20
+  },
+  "new_outer_model_fits": 40,
+  "new_selected_inner_configurations": 40,
+  "new_grid_candidates": 360,
+  "new_inner_candidate_fits": 1800,
+  "outer_evaluation_groups": 60,
+  "outer_scores": 31008,
+  "new_outer_scores": 20672,
+  "unique_test_records_per_model_and_group": 2584,
+  "paired_delta_rows": 20,
+  "checks": [
+    "Exact source row, label and input-group alignment with the original outer test sets.",
+    "Original split list compared with independently regenerated splits.",
+    "Fitted category sets and selected input columns match the training data.",
+    "Complete finite transformed features and outer scores.",
+    "Ranking metrics independently recomputed with score groups preserved across CSV serialization.",
+    "Selected parameters match the original grids and maximal inner mean AP."
+  ],
+  "environment": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.1.3",
+    "joblib": "1.6.0",
+    "python": "3.12.14",
+    "threadpoolctl": "3.6.0",
+    "cloudpickle": "3.1.2",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "result_sha256": {
+    "model_comparison.csv": "ae2e3858d593dacfa58e1defb9c28a92c0e4787835b1eb1ec9ad207cae06720a",
+    "outer_fold_metrics.csv": "d9bb81165bdd84614605090b4f4d3f7a22bca1243ce3ca52ff24900fb5fecd15",
+    "paired_fold_differences.csv": "7350c2f6eeb99bac35f83c63f835ac325a066be148ff5d2e4a51c25397f6d8b8",
+    "outer_predictions.csv": "b66fd28aefa19df751ad46d45c00db67bb3a620fbeefe0a176c6f439e931e15b",
+    "inner_candidates.csv": "b36d85d1b004edace5dc78a540dd62ad477e41ee272108117e92792139a8fbc4",
+    "score_tie_audit.csv": "1338e5b7ef37928b980b699385a2858d99c4c9852c93a5e2446ea7972b98d1cc",
+    "preprocessing_audit.csv": "ea553d829d9b20f8e31b679cdac5ea960b2446378468fb33dd9dc9939e343182"
+  }
+}

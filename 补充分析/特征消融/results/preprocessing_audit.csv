@@ -1,0 +1,41 @@
+﻿feature_count,outer_fold,model,categorical_inputs,numeric_inputs,transformed_columns,unique_test_input_combinations,unseen_category_test_counts,fit_warnings
+3,1,LR,3,0,8,11,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,1,RF,3,0,8,11,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,1,RBF-SVM,3,0,8,11,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,1,XGBoost,3,0,8,11,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,2,LR,3,0,8,12,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,2,RF,3,0,8,12,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,2,RBF-SVM,3,0,8,12,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,2,XGBoost,3,0,8,12,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,3,LR,3,0,8,9,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,3,RF,3,0,8,9,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,3,RBF-SVM,3,0,8,9,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,3,XGBoost,3,0,8,9,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,4,LR,3,0,8,12,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,4,RF,3,0,8,12,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,4,RBF-SVM,3,0,8,12,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,4,XGBoost,3,0,8,12,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,5,LR,3,0,8,13,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,5,RF,3,0,8,13,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,5,RBF-SVM,3,0,8,13,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+3,5,XGBoost,3,0,8,13,"{""ghazard"": 0, ""seismic"": 0, ""seismoacoustic"": 0}",{}
+15,1,LR,1,14,16,515,"{""shift"": 0}",{}
+15,1,RF,1,14,16,515,"{""shift"": 0}",{}
+15,1,RBF-SVM,1,14,16,515,"{""shift"": 0}",{}
+15,1,XGBoost,1,14,16,515,"{""shift"": 0}",{}
+15,2,LR,1,14,16,516,"{""shift"": 0}",{}
+15,2,RF,1,14,16,516,"{""shift"": 0}",{}
+15,2,RBF-SVM,1,14,16,516,"{""shift"": 0}",{}
+15,2,XGBoost,1,14,16,516,"{""shift"": 0}",{}
+15,3,LR,1,14,16,516,"{""shift"": 0}",{}
+15,3,RF,1,14,16,516,"{""shift"": 0}",{}
+15,3,RBF-SVM,1,14,16,516,"{""shift"": 0}",{}
+15,3,XGBoost,1,14,16,516,"{""shift"": 0}",{}
+15,4,LR,1,14,16,516,"{""shift"": 0}",{}
+15,4,RF,1,14,16,516,"{""shift"": 0}",{}
+15,4,RBF-SVM,1,14,16,516,"{""shift"": 0}",{}
+15,4,XGBoost,1,14,16,516,"{""shift"": 0}",{}
+15,5,LR,1,14,16,515,"{""shift"": 0}",{}
+15,5,RF,1,14,16,515,"{""shift"": 0}",{}
+15,5,RBF-SVM,1,14,16,515,"{""shift"": 0}",{}
+15,5,XGBoost,1,14,16,515,"{""shift"": 0}",{}
